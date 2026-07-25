@@ -1,0 +1,50 @@
+shapefile,join_name,csv_name,stationID,region_en,basin,NSE,area_km2,centroid_lon,centroid_lat,n_period_values,min_year,max_year
+BA_AnKhe.shp,ankhe,ankhe,Q_BA_0001,South Central,Ba,0.6,1346.048782,108.5277696,14.23595316,1,1983,1996
+BA_CungSon.shp,cungson,cungson,Q_BA_0003,Central Highlands,Ba,0.65,12350.62767,108.5363513,13.49350497,1,1985,1998
+BA_Pmore.shp,pmore,pmore,Q_BA_0004,Central Highlands,Ba,0.53,311.2672767,108.345226,14.13401562,1,2005,2019
+ca_dua.shp,dua,dua,Q_CA_0001,Red River Delta,Ca,0.02,20752.79979,104.3589746,19.52541851,1,1977,1993
+Ca_HoaDuyet.shp,hoaduyet,hoaduyet,Q_CA_0002,South Central,Ca,0.36,1866.792687,105.6135377,18.20738266,1,1997,2008
+ca_nkhanh.shp,nkhanh,nkhanh,Q_CA_0004,Red River Delta,Ca,0.77,4208.234422,105.1001117,19.50940793,1,1977,1997
+Ca_QuyChau.shp,quychau,quychau,Q_CA_0005,Red River Delta,Ca,0.33,2000.890498,104.9119302,19.59236597,1,1977,1996
+Ca_SonDiem.shp,sondiem,sondiem,Q_CA_0006,North Central,Ca,0.33,605.3485098,105.2418948,18.42150758,1,1997,2008
+ht_BanCung.shp,bancung,bancung,Q_HT_0002,Northwest,Hong-ThaiBinh,0.57,2656.008648,103.782799,22.06858418,1,2003,2007
+ht_baoyen.shp,baoyen,baoyen,Q_HT_0003,Northeast,Hong-ThaiBinh,0.34,4446.77298,104.3849224,22.70024455,1,1982,1996
+ht_chiemhoa.shp,chiemhoa,chiemhoa,Q_HT_0005,Northeast,Hong-ThaiBinh,0.53,14261.67462,105.3625383,22.95849418,1,1977,1993
+ht_chu.shp,chu,chu,Q_HT_0006,Northeast,Hong-ThaiBinh,0.66,2090.160063,106.855504,21.41329894,1,1977,1998
+ht_ghenhga.shp,ghenhga,ghenhga,Q_HT_0009,Northeast,Hong-ThaiBinh,-0.36,27210.27,105.0115144,22.95793132,1,1977,1993
+ht_giabay.shp,giabay,giabay,Q_HT_0010,Northeast,Hong-ThaiBinh,0.7,2784.694532,105.8036671,21.95187072,1,1992,2001
+ht_khelech.shp,khelech,khelech,Q_HT_0013,Northeast,Hong-ThaiBinh,0.05,498.5384681,104.3156343,21.9983332,1,1980,1999
+ht_lamson.shp,lamson,lamson,Q_HT_0015,Red River Delta,Hong-ThaiBinh,0.47,33.84158749,105.4833699,20.9132068,1,1970,1995
+ht_mucc.shp,mucc,mucc,Q_HT_0017,Northeast,Hong-ThaiBinh,0.44,245.6745791,104.1484955,21.8082429,1,2012,2015
+ht_nahu.shp,nahu,nahu,Q_HT_0018,Northwest,Hong-ThaiBinh,-0.04,161.980595,102.9485704,22.41431365,1,2007,2013
+ht_nammuc.shp,nammuc,nammuc,Q_HT_0020,Northwest,Hong-ThaiBinh,0.17,2809.282171,103.0106208,21.65729581,1,1977,1998
+ht_ngoihut.shp,ngoihut,ngoihut,Q_HT_0021,Northeast,Hong-ThaiBinh,0.55,616.0111726,104.3658281,21.8233414,1,1980,1993
+ht_quangcu.shp,quangcu,quangcu,Q_HT_0022,Northeast,Hong-ThaiBinh,-1,1155.465043,105.4794497,21.85966709,1,2012,2015
+ht_thanhson.shp,thanhson,thanhson,Q_HT_0025,Northeast,Hong-ThaiBinh,0.67,1167.830968,104.9758288,21.17226728,1,1989,2004
+ht_vinhyen.shp,vinhyen,vinhyen,Q_HT_0027,Northeast,Hong-ThaiBinh,0.19,134.7071381,104.4489887,22.43369467,1,1977,1998
+ma_camthuy.shp,camthuy,camthuy,Q_MA_0001,Red River Delta,Ma,0.53,18847.32243,104.0542354,20.73861501,1,2000,2005
+Ma_XaLa.shp,xala,xala,Q_MA_0004,Northwest,Ma,-0.02,6302.720318,103.4851178,21.15694256,1,1977,1995
+MK_BanDon.shp,bandon,bandon,Q_MK_0001,Central Highlands,Mekong,-0.98,10936.42869,108.1496169,12.46048414,1,1981,1992
+mk_banyen.shp,banyen,banyen,Q_MK_0002,Northwest,Mekong,-0.39,644.4263373,103.0662073,21.18231018,1,1977,1998
+MK_Cau14.shp,cau14,cau14,Q_MK_0003,Central Highlands,Mekong,-1.88,8734.558124,108.2037249,12.3890147,1,1981,1993
+MK_GiangSon.shp,giangson,giangson,Q_MK_0005,Central Highlands,Mekong,0.76,3186.207669,108.4358747,12.63010457,1,1981,2000
+MK_KonPlong.shp,konplong,konplong,Q_MK_0006,Central Highlands,Mekong,0.07,923.2933314,108.1712655,14.70937165,1,2003,2006
+MK_KonTum.shp,kontum,kontum,Q_MK_0007,Central Highlands,Mekong,0.16,2937.998469,108.1762933,14.41910952,1,1983,1996
+MK_KrongBuk.shp,krongbuk,krongbuk,Q_MK_0008,Central Highlands,Mekong,0.2,459.2661111,108.28498,12.92531631,1,1980,1995
+SK_AnChi.shp,anchi,anchi,Q_SK_0001,South Central,Others,0.64,761.6876011,108.7029965,14.76651507,1,1987,2003
+SK_AnHoa.shp,anhoa,anhoa,Q_SK_0002,South Central,Others,0.75,393.895991,108.8476915,14.63873998,1,1984,2001
+SK_BinhLieu.shp,binhlieu,binhlieu,Q_SK_0003,Northeast,Others,0.48,504.1811139,107.4578626,21.56405424,1,1981,2000
+SK_DongTam.shp,dongtam,dongtam,Q_SK_0004,North Central,Others,0.56,2018.857459,105.8971427,17.80082712,1,1977,1981
+SK_DongTrang.shp,dongtrang,dongtrang,Q_SK_0005,South Central,Others,0.49,1440.953989,108.8519101,12.33802548,1,1983,1998
+SK_GiaVong.shp,giavong,giavong,Q_SK_0006,North Central,Others,0.63,276.5951042,106.8423465,16.89284417,1,1979,1999
+SK_SonGiang.shp,songiang,songiang,Q_SK_0007,South Central,Others,0.57,2640.621604,108.4035229,14.91240273,1,1983,1996
+SK_SongLuy.shp,songluy,songluy,Q_SK_0008,Central Highlands,Others,-0.11,1014.965646,108.2458494,11.37058541,1,1981,1995
+SD_CanDang.shp,candang,candang,Q_SD_0001,Southeast,SaiGon-DongNai,0.36,693.3550738,106.0764058,11.70319115,1,1981,2000
+SD_DaiNga.shp,dainga,dainga,Q_SD_0003,Central Highlands,SaiGon-DongNai,0.18,391.7333709,107.8863241,11.643416,1,1979,1994
+SD_DakNong.shp,daknong,daknong,Q_SD_0002,Central Highlands,SaiGon-DongNai,-0.39,274.9683191,107.709742,12.12289237,1,1981,2000
+SD_PhuocHoa.shp,phuochoa,phuochoa,Q_SD_0005,Central Highlands,SaiGon-DongNai,0.26,5557.482095,107.0308772,11.8596067,1,1981,1987
+SD_TaLai.shp,talai,talai,Q_SD_0006,Central Highlands,SaiGon-DongNai,0.3,9309.362327,107.895942,11.77958514,1,1987,1996
+SD_TaPao.shp,tapao,tapao,Q_SD_0007,Central Highlands,SaiGon-DongNai,0.12,2048.210876,107.9023361,11.42697404,1,1977,1987
+SD_ThanhBinh.shp,thanhbinh,thanhbinh,Q_SD_0008,Central Highlands,SaiGon-DongNai,-0.07,326.1027414,108.36605,11.87515833,1,1983,2001
+VT_NongSon.shp,nongson,nongson,Q_VT_0001,South Central,VuGiaThuBon,0.49,3201.038108,108.116946,15.37737279,1,1981,1997
+VT_ThanhMy.shp,thanhmy,thanhmy,Q_VT_0002,South Central,VuGiaThuBon,0.6,2045.458311,107.7952344,15.39774854,1,1981,1997

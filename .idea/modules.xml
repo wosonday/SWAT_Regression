@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/SWAT_Regression.iml" filepath="$PROJECT_DIR$/.idea/SWAT_Regression.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/swat-regression.iml" filepath="$PROJECT_DIR$/.idea/swat-regression.iml" />
     </modules>
   </component>
 </project>

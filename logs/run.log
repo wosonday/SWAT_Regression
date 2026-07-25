@@ -1,0 +1,308 @@
+
+============================================================
+Session: 2026-07-21 20:44:56
+============================================================
+2026-07-21 20:44:56,505 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ht_Chu\\Scenarios\\Default\\TxtInOut'
+2026-07-21 20:44:56,505 | INFO | spyswat.swat_project | Found 12 HRUs in 39 subbasins
+2026-07-21 20:45:00,063 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 20:45:00,063 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ht_Chu\Scenarios\Default\TxtInOut
+2026-07-21 20:46:50,169 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ma_CamThuy\\ma_CamThuy\\TxtInOut'
+2026-07-21 20:46:50,170 | INFO | spyswat.swat_project | Found 16 HRUs in 21 subbasins
+2026-07-21 20:46:52,494 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 20:46:52,494 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ma_CamThuy\ma_CamThuy\TxtInOut
+2026-07-21 20:48:05,336 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sk_AnHoa\\Scenarios\\Default\\TxtInOut'
+2026-07-21 20:48:05,336 | INFO | spyswat.swat_project | Found 12 HRUs in 19 subbasins
+2026-07-21 20:48:07,560 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 20:48:07,560 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sk_AnHoa\Scenarios\Default\TxtInOut
+2026-07-21 20:49:05,614 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sd_TaLai\\sd_TaLai\\TxtInOut'
+2026-07-21 20:49:05,615 | INFO | spyswat.swat_project | Found 21 HRUs in 9 subbasins
+2026-07-21 20:49:08,860 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 20:49:08,860 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sd_TaLai\sd_TaLai\TxtInOut
+2026-07-21 20:49:59,401 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sBa_rivBasin\\Scenarios\\Default\\TxtInOut'
+2026-07-21 20:49:59,401 | INFO | spyswat.swat_project | Found 17 HRUs in 71 subbasins
+2026-07-21 20:50:09,413 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\swat_695.exe
+2026-07-21 20:50:09,413 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sBa_rivBasin\Scenarios\Default\TxtInOut
+
+============================================================
+Session: 2026-07-21 20:58:28
+============================================================
+2026-07-21 20:58:28,279 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ht_Chu\\Scenarios\\Default\\TxtInOut'
+2026-07-21 20:58:28,279 | INFO | spyswat.swat_project | Found 12 HRUs in 39 subbasins
+2026-07-21 20:58:31,900 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 20:58:31,900 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ht_Chu\Scenarios\Default\TxtInOut
+2026-07-21 21:00:22,110 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ma_CamThuy\\ma_CamThuy\\TxtInOut'
+2026-07-21 21:00:22,110 | INFO | spyswat.swat_project | Found 16 HRUs in 21 subbasins
+2026-07-21 21:00:24,469 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 21:00:24,469 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ma_CamThuy\ma_CamThuy\TxtInOut
+2026-07-21 21:01:34,724 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sk_AnHoa\\Scenarios\\Default\\TxtInOut'
+2026-07-21 21:01:34,724 | INFO | spyswat.swat_project | Found 12 HRUs in 19 subbasins
+2026-07-21 21:01:37,220 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 21:01:37,221 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sk_AnHoa\Scenarios\Default\TxtInOut
+2026-07-21 21:02:31,565 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sd_TaLai\\sd_TaLai\\TxtInOut'
+2026-07-21 21:02:31,565 | INFO | spyswat.swat_project | Found 21 HRUs in 9 subbasins
+2026-07-21 21:02:33,788 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-21 21:02:33,788 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sd_TaLai\sd_TaLai\TxtInOut
+2026-07-21 21:03:24,525 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sBa_rivBasin\\Scenarios\\Default\\TxtInOut'
+2026-07-21 21:03:24,525 | INFO | spyswat.swat_project | Found 17 HRUs in 71 subbasins
+2026-07-21 21:03:34,696 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\swat_695.exe
+2026-07-21 21:03:34,697 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sBa_rivBasin\Scenarios\Default\TxtInOut
+
+============================================================
+Session: 2026-07-22 10:40:12
+============================================================
+2026-07-22 10:40:12,151 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:40:12,151 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-22 10:43:13
+============================================================
+2026-07-22 10:43:13,705 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:43:13,705 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:43:13,762 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:43:13,763 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:43:13,812 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:43:13,812 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:43:13,852 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:43:13,852 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-22 10:44:20
+============================================================
+2026-07-22 10:44:20,032 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:44:20,032 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:44:20,081 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:44:20,082 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:44:20,122 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:44:20,123 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:44:20,164 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:44:20,164 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:44:20,225 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:44:20,225 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-22 10:45:34
+============================================================
+2026-07-22 10:45:34,375 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:45:34,376 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:45:34,422 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:45:34,423 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:45:34,463 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:45:34,463 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:45:34,502 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:45:34,502 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:45:34,544 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:45:34,544 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-22 10:49:02
+============================================================
+2026-07-22 10:49:02,437 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:02,437 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:02,484 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:02,484 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:02,524 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:02,524 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:02,565 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:02,565 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:02,606 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:02,607 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-22 10:49:31
+============================================================
+2026-07-22 10:49:31,934 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:31,935 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:31,984 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:31,984 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:32,025 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:32,025 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:32,063 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:32,063 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:49:32,104 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:49:32,104 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-22 10:50:43
+============================================================
+2026-07-22 10:50:43,374 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:50:43,374 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:50:43,421 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:50:43,421 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:50:43,463 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:50:43,463 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:50:43,502 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:50:43,502 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-22 10:50:43,542 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-22 10:50:43,542 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-24 22:09:39
+============================================================
+2026-07-24 22:09:39,876 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ht_Chu\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:09:39,876 | INFO | spyswat.swat_project | Found 12 HRUs in 39 subbasins
+2026-07-24 22:09:43,613 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:09:43,613 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ht_Chu\Scenarios\Default\TxtInOut
+
+============================================================
+Session: 2026-07-24 22:14:24
+============================================================
+2026-07-24 22:14:24,187 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ht_Chu\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:14:24,188 | INFO | spyswat.swat_project | Found 12 HRUs in 39 subbasins
+2026-07-24 22:14:24,786 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:14:24,786 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ht_Chu\Scenarios\Default\TxtInOut
+2026-07-24 22:16:04,724 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ca_QuyChau\\ca_QuyChau\\TxtInOut'
+2026-07-24 22:16:04,724 | INFO | spyswat.swat_project | Found 10 HRUs in 17 subbasins
+2026-07-24 22:16:06,662 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:16:06,662 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ca_QuyChau\ca_QuyChau\TxtInOut
+2026-07-24 22:17:04,545 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\mk_BanYen\\mk_BanYen\\TxtInOut'
+2026-07-24 22:17:04,545 | INFO | spyswat.swat_project | Found 6 HRUs in 9 subbasins
+2026-07-24 22:17:05,321 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:17:05,321 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\mk_BanYen\mk_BanYen\TxtInOut
+2026-07-24 22:17:31,181 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sd_TaLai\\sd_TaLai\\TxtInOut'
+2026-07-24 22:17:31,183 | INFO | spyswat.swat_project | Found 21 HRUs in 9 subbasins
+2026-07-24 22:17:33,445 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:17:33,445 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sd_TaLai\sd_TaLai\TxtInOut
+2026-07-24 22:18:23,878 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sBa_rivBasin\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:18:23,878 | INFO | spyswat.swat_project | Found 17 HRUs in 71 subbasins
+2026-07-24 22:18:34,279 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\swat_695.exe
+2026-07-24 22:18:34,279 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sBa_rivBasin\Scenarios\Default\TxtInOut
+
+============================================================
+Session: 2026-07-24 22:24:01
+============================================================
+2026-07-24 22:24:01,718 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:24:01,718 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-24 22:24:01,776 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:24:01,776 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-24 22:24:01,832 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:24:01,832 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-24 22:24:01,868 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:24:01,868 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-24 22:26:44
+============================================================
+2026-07-24 22:26:44,858 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:26:44,858 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-24 22:30:17
+============================================================
+2026-07-24 22:30:17,204 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ht_Chu\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:30:17,204 | INFO | spyswat.swat_project | Found 12 HRUs in 39 subbasins
+2026-07-24 22:30:17,814 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:30:17,814 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ht_Chu\Scenarios\Default\TxtInOut
+2026-07-24 22:31:58,751 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ca_QuyChau\\ca_QuyChau\\TxtInOut'
+2026-07-24 22:31:58,751 | INFO | spyswat.swat_project | Found 10 HRUs in 17 subbasins
+2026-07-24 22:31:59,055 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:31:59,055 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ca_QuyChau\ca_QuyChau\TxtInOut
+2026-07-24 22:32:52,317 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\mk_BanYen\\mk_BanYen\\TxtInOut'
+2026-07-24 22:32:52,317 | INFO | spyswat.swat_project | Found 6 HRUs in 9 subbasins
+2026-07-24 22:32:52,444 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:32:52,445 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\mk_BanYen\mk_BanYen\TxtInOut
+2026-07-24 22:33:15,372 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sd_TaLai\\sd_TaLai\\TxtInOut'
+2026-07-24 22:33:15,372 | INFO | spyswat.swat_project | Found 21 HRUs in 9 subbasins
+2026-07-24 22:33:15,750 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:33:15,751 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sd_TaLai\sd_TaLai\TxtInOut
+2026-07-24 22:34:02,578 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sBa_rivBasin\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:34:02,578 | INFO | spyswat.swat_project | Found 17 HRUs in 71 subbasins
+2026-07-24 22:34:04,115 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\swat_695.exe
+2026-07-24 22:34:04,115 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sBa_rivBasin\Scenarios\Default\TxtInOut
+
+============================================================
+Session: 2026-07-24 22:42:46
+============================================================
+2026-07-24 22:42:46,142 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ht_Chu\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:42:46,142 | INFO | spyswat.swat_project | Found 12 HRUs in 39 subbasins
+2026-07-24 22:42:46,786 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:42:46,786 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ht_Chu\Scenarios\Default\TxtInOut
+2026-07-24 22:44:24,525 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\ca_QuyChau\\ca_QuyChau\\TxtInOut'
+2026-07-24 22:44:24,525 | INFO | spyswat.swat_project | Found 10 HRUs in 17 subbasins
+2026-07-24 22:44:24,856 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:44:24,857 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\ca_QuyChau\ca_QuyChau\TxtInOut
+2026-07-24 22:45:15,857 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\mk_BanYen\\mk_BanYen\\TxtInOut'
+2026-07-24 22:45:15,857 | INFO | spyswat.swat_project | Found 6 HRUs in 9 subbasins
+2026-07-24 22:45:15,994 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:45:15,994 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\mk_BanYen\mk_BanYen\TxtInOut
+2026-07-24 22:45:40,055 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sd_TaLai\\sd_TaLai\\TxtInOut'
+2026-07-24 22:45:40,055 | INFO | spyswat.swat_project | Found 21 HRUs in 9 subbasins
+2026-07-24 22:45:40,454 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-24 22:45:40,455 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sd_TaLai\sd_TaLai\TxtInOut
+2026-07-24 22:46:23,937 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'E:\\naf\\sBa_rivBasin\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:46:23,937 | INFO | spyswat.swat_project | Found 17 HRUs in 71 subbasins
+2026-07-24 22:46:25,598 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\swat_695.exe
+2026-07-24 22:46:25,598 | INFO | spyswat.swat_calib.run.run | Working directory: E:\naf\sBa_rivBasin\Scenarios\Default\TxtInOut
+
+============================================================
+Session: 2026-07-24 22:49:58
+============================================================
+2026-07-24 22:49:58,948 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:49:58,948 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-24 22:49:58,995 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:49:58,995 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-24 22:49:59,040 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:49:59,040 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-24 22:49:59,080 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:49:59,080 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+2026-07-24 22:49:59,123 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\pomore\\pomore\\Scenarios\\Default\\TxtInOut'
+2026-07-24 22:49:59,123 | INFO | spyswat.swat_project | Found 12 HRUs in 13 subbasins
+
+============================================================
+Session: 2026-07-25 07:02:07
+============================================================
+2026-07-25 07:02:07,807 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\5.Nam_trung_bo\\ba_AnKhe\\Scenarios\\Default\\TxtInOut'
+2026-07-25 07:02:07,807 | INFO | spyswat.swat_project | Found 19 HRUs in 19 subbasins
+2026-07-25 07:02:07,808 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:02:07,808 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\5.Nam_trung_bo\ba_AnKhe\Scenarios\Default\TxtInOut
+2026-07-25 07:03:03,704 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\1.Dong_Bac\\bk_LangSon\\Scenarios\\Default\\TxtInOut'
+2026-07-25 07:03:03,704 | INFO | spyswat.swat_project | Found 23 HRUs in 21 subbasins
+2026-07-25 07:03:03,704 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:03:03,705 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\1.Dong_Bac\bk_LangSon\Scenarios\Default\TxtInOut
+2026-07-25 07:04:16,165 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\5.Nam_trung_bo\\ca_HoaDuyet\\Scenarios\\Default\\TxtInOut'
+2026-07-25 07:04:16,165 | INFO | spyswat.swat_project | Found 12 HRUs in 17 subbasins
+2026-07-25 07:04:16,165 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:04:16,166 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\5.Nam_trung_bo\ca_HoaDuyet\Scenarios\Default\TxtInOut
+2026-07-25 07:05:09,768 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\3.DB_Song_hong\\ca_NKhanh\\ca_NKhanh\\TxtInOut'
+2026-07-25 07:05:09,769 | INFO | spyswat.swat_project | Found 12 HRUs in 31 subbasins
+2026-07-25 07:05:09,769 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:05:09,769 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\3.DB_Song_hong\ca_NKhanh\ca_NKhanh\TxtInOut
+2026-07-25 07:06:18,563 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\3.DB_Song_hong\\ca_QuyChau\\ca_QuyChau\\TxtInOut'
+2026-07-25 07:06:18,563 | INFO | spyswat.swat_project | Found 10 HRUs in 17 subbasins
+2026-07-25 07:06:18,564 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:06:18,564 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\3.DB_Song_hong\ca_QuyChau\ca_QuyChau\TxtInOut
+2026-07-25 07:07:00,759 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\4.Bac_trung_bo\\ca_SonDiem\\Scenarios\\Default\\TxtInOut'
+2026-07-25 07:07:00,759 | INFO | spyswat.swat_project | Found 11 HRUs in 15 subbasins
+2026-07-25 07:07:00,760 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:07:00,760 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\4.Bac_trung_bo\ca_SonDiem\Scenarios\Default\TxtInOut
+2026-07-25 07:07:31,260 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\3.DB_Song_hong\\ca_YThuong\\ca_YThuong\\TxtInOut'
+2026-07-25 07:07:31,260 | INFO | spyswat.swat_project | Found 20 HRUs in 15 subbasins
+2026-07-25 07:07:31,260 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:07:31,261 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\3.DB_Song_hong\ca_YThuong\ca_YThuong\TxtInOut
+2026-07-25 07:08:21,182 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\1.Dong_Bac\\ht_BaoYen\\Scenarios\\Default\\TxtInOut'
+2026-07-25 07:08:21,182 | INFO | spyswat.swat_project | Found 16 HRUs in 25 subbasins
+2026-07-25 07:08:21,182 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 07:08:21,182 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\1.Dong_Bac\ht_BaoYen\Scenarios\Default\TxtInOut
+
+============================================================
+Session: 2026-07-25 12:10:56
+============================================================
+2026-07-25 12:10:56,286 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\5.Nam_trung_bo\\ba_AnKhe\\Scenarios\\Default\\TxtInOut'
+2026-07-25 12:10:56,286 | INFO | spyswat.swat_project | Found 19 HRUs in 19 subbasins
+2026-07-25 12:10:56,288 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 12:10:56,288 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\5.Nam_trung_bo\ba_AnKhe\Scenarios\Default\TxtInOut
+2026-07-25 12:11:58,686 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\1.Dong_Bac\\bk_LangSon\\Scenarios\\Default\\TxtInOut'
+2026-07-25 12:11:58,686 | INFO | spyswat.swat_project | Found 23 HRUs in 21 subbasins
+2026-07-25 12:11:58,688 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 12:11:58,688 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\1.Dong_Bac\bk_LangSon\Scenarios\Default\TxtInOut
+2026-07-25 12:13:13,555 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\5.Nam_trung_bo\\ca_HoaDuyet\\Scenarios\\Default\\TxtInOut'
+2026-07-25 12:13:13,555 | INFO | spyswat.swat_project | Found 12 HRUs in 17 subbasins
+2026-07-25 12:13:13,556 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 12:13:13,556 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\5.Nam_trung_bo\ca_HoaDuyet\Scenarios\Default\TxtInOut
+2026-07-25 12:14:11,776 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\3.DB_Song_hong\\ca_NKhanh\\ca_NKhanh\\TxtInOut'
+2026-07-25 12:14:11,777 | INFO | spyswat.swat_project | Found 12 HRUs in 31 subbasins
+2026-07-25 12:14:11,778 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 12:14:11,778 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\3.DB_Song_hong\ca_NKhanh\ca_NKhanh\TxtInOut
+2026-07-25 12:15:29,088 | INFO | spyswat.swat_project | SWAT Project initialized: FOLDER TxtInOut: 'D:\\Project\\2025_NAFOSTED\\SWAT\\_per\\3.DB_Song_hong\\ca_QuyChau\\ca_QuyChau\\TxtInOut'
+2026-07-25 12:15:29,089 | INFO | spyswat.swat_project | Found 10 HRUs in 17 subbasins
+2026-07-25 12:15:31,236 | INFO | spyswat.swat_calib.run.run | Executing SWAT: D:\RSWAT\_SWAT_RUN\SWAT_637.exe
+2026-07-25 12:15:31,236 | INFO | spyswat.swat_calib.run.run | Working directory: D:\Project\2025_NAFOSTED\SWAT\_per\3.DB_Song_hong\ca_QuyChau\ca_QuyChau\TxtInOut

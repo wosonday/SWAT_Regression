@@ -1,101 +1,108 @@
 import pandas as pd
 import numpy as np
+
+from evaluate_regression import (compute_metrics, split_tiers,
+                                 plot_overview, plot_pred_vs_actual, plot_residuals,
+                                 plot_target_detail, plot_export_distribution, plot_pred_vs_actual_layers)
+
 from sklearn.linear_model import LinearRegression
-from MAP import MappingFuture
+from sklearn.model_selection import GroupKFold, cross_val_predict
+from sklearn.metrics import r2_score, mean_squared_error
 
 
-soil_map = {
-    1:1,2:1,3:1,4:1,5:1,6:1,
-    7:2,8:2,9:2,
-    10:3,
-    11:4,12:4,
-    13:5,14:5,
-    15:6,
-    16:7,
-    17:8,
-    18:9,
-    19:10,
-    20:11,
-    21:12,
-    22:13,23:13,24:13,
-    25:14,
-    26:15
-}
 
-slope_map = {
-    1:1,2:1,
-    3:2,
-    4:3,5:3,6:3,7:3,
-    8:2,9:2
-}
+CAT_FEATURES = ['Luse_code', 'soil_code', 'slope_code',
+                'Soil Hydrologic Group_code', 'Texture_code']
+
+NUM_FEATURES = ['Maximum rooting depth(mm)']
 
 
-def preprocess(df, soil = 'soil_code_x', slope = 'slope_code_x'):
-    df = df.copy()
-    df[soil]  = df[soil].map(soil_map)
-    df[slope] = df[slope].map(slope_map)
-
-    for c in df.columns:
-        df[c] = df[c].astype("category")
-    return df
-
+LOCC = ['cungson', 'chu', 'camthuy', 'giangson', 'anhoa', 'talai']
 
 def filt_basin(df):
     df['hru_code'] = pd.to_numeric(df['hru_code'], errors='coerce')
     df = df.dropna(subset=['hru_code'])
     df['hru_code'] = df['hru_code'].astype(int)
     df = df[df['hru_code'] % 10000 != 0]
-    df = df.dropna(axis=1, how='all')
-    return df
+    return df.dropna(axis=1, how='all')
+
+
+def build_features(df, cat_cols, num_cols, fit_cols=None):
+    df = df.copy()
+    for c in cat_cols:
+        df[c] = df[c].astype('Int64').astype('category')
+    X = pd.concat([pd.get_dummies(df[cat_cols], drop_first=True),
+                   df[num_cols].astype(float)], axis=1)
+    if fit_cols is not None:                       # căn schema khi predict
+        unseen = [c for c in X.columns if c not in fit_cols]
+        if unseen: print("[WARN] drop the unseen:", unseen)
+        X = X.reindex(columns=fit_cols, fill_value=0)
+    return X.astype(float)
+
 
 def main():
-    df_train = pd.read_csv('data/HRU_update.csv')
-    df_train = filt_basin(df_train)
-    df_train = df_train[df_train['basin'] != 'sd_DaiNga']
-    df_pred = pd.read_csv('data/sd_dainga_HRU_test.csv')
-    print(df_pred.columns.tolist())
-    df_pred['soil_code'] = MappingFuture('soil').encode_series(df_pred['soil_code'])
-    df_pred['Luse_code'] = MappingFuture('landuse').encode_series(df_pred['Luse_code'])
-    df_pred['Texture_code'] = MappingFuture('soil_texture').encode_series(df_pred['Texture_code'])
-    df_pred['Soil Hydrologic Group_code'] = MappingFuture('hydrologic_group').encode_series(df_pred['Soil Hydrologic Group_code'])
-    df_pred['slope_code'] = MappingFuture('slope').encode_series(df_pred['slope_code'])
-    df_pred = filt_basin(df_pred)
+    df = filt_basin(pd.read_csv('data/raster_processing/final/HRU_swat_optimize.csv'))
+    df.columns = [c[:-2] if c.endswith('_x') else c for c in df.columns]
+
+    y_cols = [c for c in df.columns if c.endswith('_y')]
+    y = df[y_cols].copy()
+    y.columns = [c[:-2] for c in y_cols]
+    y = y.drop(columns=y.columns[y.isna().all()])
+
+    keep = y.notna().all(axis=1)
+    df, y = df[keep].reset_index(drop=True), y[keep].reset_index(drop=True)
+    print("y:", y.shape)
+
+    X = build_features(df, CAT_FEATURES, NUM_FEATURES)
+    print("X:", X.shape)
+
+    gid = X.astype(str).agg('|'.join, axis=1).factorize()[0]
+    print("Len number unique CV:", len(np.unique(gid)))
+
+    model = LinearRegression()
+    yoof  = pd.DataFrame(
+        cross_val_predict(model, X, y, groups=gid, cv=GroupKFold(5)),
+        columns=y.columns, index=y.index
+        )
+
+    metrics = compute_metrics(y, yoof)
+    print(metrics.to_string(index=False))
+
+    #set threshold
+    high, low = split_tiers(metrics, thresh=0.5)
+    print("high:", high)
+    print("low:", low)
 
 
-    feature_col = df_train.columns[df_train.columns.str.endswith('_x')]
-    target_col = df_train.columns[df_train.columns.str.endswith('_y')]
-    feature = feature_col.str.replace('_x', '', regex=False)
-    target = target_col.str.replace('_y', '', regex=False)
-
-    df_processed = preprocess(df_train)
-    x_train = df_processed[feature_col].copy()
-    y_train = df_processed[target_col].copy()
-
-    x_train.columns = feature
-    y_train.columns = target
-
-    # 5. one‑hot cho biến phân loại
-    x_train = pd.get_dummies(x_train, columns=feature, drop_first=True)
-    print(x_train)
-    print(x_train.shape)
-    # 6. fit Linear Regression
-    lr = LinearRegression()
-    lr.fit(x_train, y_train)
 
 
+    model.fit(X, y)
+    df_pred = pd.read_csv('data/raster_processing/final/HRU_index_lookup.csv')
+    Xp = build_features(df_pred, CAT_FEATURES, NUM_FEATURES, fit_cols=X.columns)
+    out = pd.DataFrame(model.predict(Xp), columns=y.columns)
 
-    X_pred = df_pred[feature].copy()
-    X_pred = pd.get_dummies(X_pred, columns=feature, drop_first=True)
-    print(1231231231, X_pred)
-    # căn cột cho giống X_train
-    X_pred = X_pred.reindex(columns=x_train.columns, fill_value=0)
-    print('after', X_pred)
-    # 8. predict
-    y_hat = lr.predict(X_pred)
-    print(y_hat)
-    df_pred[target] = y_hat
-    df_pred.to_csv("sd_daiNga_LR.csv", index=False)
+    for t in low:
+        out[t] = y[t].mean()
 
+    BOUNDS = {
+        'CN2': (35, 98), 'ESCO': (0, 1), 'GW_REVAP': (0.02, 0.20),
+        'ALPHA_BF': (0, 1), 'GW_DELAY': (0, 500), 'RCHRG_DP': (0, 1),
+        }
+    for c, (lo, hi) in BOUNDS.items():
+        if c in out.columns:
+            out[c] = out[c].clip(lo, hi)
+
+    df_pred[list(out.columns)] = np.round(out.values, 3)
+    df_pred.to_csv('VN_HRU_index_pred.csv', index=False)
+    print("export:", df_pred.shape)
+
+    #plot
+    plot_target_detail(y, yoof, high)
+    plot_export_distribution(y, out, high)
+    plot_overview(metrics)
+    plot_pred_vs_actual(y, yoof, high)
+    plot_residuals(y, yoof, high)
+    plot_pred_vs_actual_layers(y, yoof, high)
 
 if __name__ == "__main__":
     main()

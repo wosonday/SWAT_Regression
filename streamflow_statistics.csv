@@ -1,0 +1,6 @@
+model,station,start,end,n_obs,n_sim,nse,r2,rmse,pbias,kge,nse_rating,pbias_rating
+ht_Chu,Q_HT_0006,1977-01-01,1998-12-31,8035,8035,0.5440,0.5490,86.3270,-1.7980,0.6770,Satisfactory,Very Good
+ca_QuyChau,Q_CA_0005,1977-01-01,1996-12-31,7305,7305,-0.2380,0.4150,131.6680,39.3280,0.3390,Unsatisfactory,Unsatisfactory
+mk_BanYen,Q_MK_0002,1977-01-01,1998-12-31,8035,8035,-1.2580,0.3240,31.7380,-58.5780,-0.0660,Unsatisfactory,Unsatisfactory
+sd_TaLai,Q_SD_0006,1987-01-01,1996-12-31,3653,3653,-0.0970,0.2780,356.1930,-46.0890,0.3380,Unsatisfactory,Unsatisfactory
+ba_CungSon,Q_BA_0003,1985-01-01,1998-12-31,5113,5113,0.5190,0.5280,385.0900,9.4790,0.6550,Satisfactory,Very Good
